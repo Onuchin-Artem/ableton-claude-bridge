@@ -20,7 +20,8 @@ It grew out of one music project and is kept deliberately small: three Python fi
 | `sync.py` | Command-line form of the two-way sync between part files and Live (see below) |
 | `test_bridge.py` | Tests of the commands, the socket protocol and the tools against an imitation of Live |
 
-Every command is listed in [COMMANDS.md](COMMANDS.md).
+Every command is listed in [COMMANDS.md](COMMANDS.md). Eleven ways of working with it, from trying chord progressions to mixing and
+mastering, are in [WORKFLOWS.md](WORKFLOWS.md).
 
 ## Safety
 
