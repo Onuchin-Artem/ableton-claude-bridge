@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ableton": {
+      "command": "/path/to/ableton-claude-bridge/.venv/bin/python",
+      "args": ["/path/to/ableton-claude-bridge/server.py"]
+    }
+  }
+}
